@@ -1,4 +1,3 @@
- customersv2 · SH
 #!/bin/bash
 # Clustify - Automated AWS Onboarding Script V2 (Webhook enabled)
 # Futtasd ezt az AWS CloudShell-ben!
